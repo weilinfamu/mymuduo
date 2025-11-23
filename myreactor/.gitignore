@@ -1,0 +1,27 @@
+# 编译产物
+build/
+*.o
+*.a
+*.so
+*.dylib
+
+# 可执行文件
+echo_server
+echo_client
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# CMake缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# 调试文件
+*.log
+core
